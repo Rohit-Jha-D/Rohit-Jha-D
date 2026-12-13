@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://rohit-jha-d.github.io/Rohit-Jha-D/"><img src="https://img.shields.io/badge/Portfolio-Live-10b981?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
-  <a href="mailto:rohitjhad.dev@gmail.com"><img src="https://img.shields.io/badge/Email-rjha13b@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:rohitjhad.dev@gmail.com"><img src="https://img.shields.io/badge/Email-rohitjhad.dev@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://linkedin.com/in/rohit-jha-d"><img src="https://img.shields.io/badge/LinkedIn-rohit--jha--d-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://github.com/Rohit-Jha-D"><img src="https://img.shields.io/badge/GitHub-Rohit--Jha--D-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
@@ -80,6 +80,6 @@ The source is in this repo: [`index.html`](./index.html) with assets in [`assets
 
 ## 📬 Let's Connect
 
-Hiring, or have a project in mind? Email me at **rjha13b@gmail.com**.
+Hiring, or have a project in mind? Email me at **rohitjhad.dev@gmail.com**.
 
 <p align="center"><i>⭐ Thanks for stopping by!</i></p>
